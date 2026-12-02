@@ -1,0 +1,18 @@
+{{> header }}
+<h2>Results</h2>
+
+<div id="result-container">
+    <p>Thanks for your interest in donating blood, {{donor.firstName}}!</p>
+
+    <h3>Your data</h3>
+    <p>Age: {{donor.age}}</p>
+    <p>Weight: {{donor.weight}} pounds</p>
+
+    <h3>Your results</h3>
+    <p>{{resultMessage}}</p>
+</div>
+
+<div id="navigation">
+    <a href="/">Back to the home page</a>
+</div>
+{{> footer }}
