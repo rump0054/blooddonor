@@ -1,7 +1,7 @@
 {{> header }}
 <h2>Results</h2>
 
-<div id="result-container">
+<div id="result_container">
     <p>Thanks for your interest in donating blood, {{donor.firstName}}!</p>
 
     <h3>Your data</h3>
@@ -10,6 +10,16 @@
 
     <h3>Your results</h3>
     <p>{{resultMessage}}</p>
+
+    <ul>
+        {{#ineligibleReasons}}
+            <li>{{.}}</li>
+        {{/ineligibleReasons}}
+    </ul>
+
+    {{^ineligibleReasons}}
+        <p><a href="#">Continue checking your eligibility with this dead link.</a></p>
+    {{/ineligibleReasons}}
 </div>
 
 <div id="navigation">
